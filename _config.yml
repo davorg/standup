@@ -9,11 +9,10 @@ timezone: Europe/London
 # URLs
 permalink: /:year/:month/:day/:title/
 
-# Theme (robust, accessible, SEO-friendly)
-remote_theme: mmistakes/minimal-mistakes@4.26.1
-# theme: null  # keep null when using remote_theme
+# Theme
+remote_theme: davorg/minimal-improvements@v0.6.1
 
-# Minimal Mistakes basics
+# Theme settings
 minimal_mistakes_skin: "default"    # try "air", "contrast", "dark" etc.
 logo: /assets/images/comedian.png   # supply a 1200x630 image for social shares
 repository: davorg/standup.co.uk    # your repo (for github-metadata)
