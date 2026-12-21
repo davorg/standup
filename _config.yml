@@ -10,10 +10,10 @@ timezone: Europe/London
 permalink: /:year/:month/:day/:title/
 
 # Theme
-remote_theme: davorg/minimal-improvements@v0.6.1
+remote_theme: davorg/minimal-improvements@v1.0.0
 
 # Theme settings
-minimal_mistakes_skin: "default"    # try "air", "contrast", "dark" etc.
+minimal_improvements_skin: "default"    # try "air", "contrast", "dark" etc.
 logo: /assets/images/comedian.png   # supply a 1200x630 image for social shares
 repository: davorg/standup.co.uk    # your repo (for github-metadata)
 
