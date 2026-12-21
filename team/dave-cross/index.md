@@ -30,4 +30,7 @@ had performed at the Banana Cabaret.
 Dave registered the domain standup.co.uk in 1999. He had such big plans
 for it. But, hey, life's like that, sometimes.
 
-{% include author-posts.html author="Dave Cross" %}
+<h2>Articles by Dave Cross</h2>
+<div class="entries-list">
+{% include documents-collection.html collection="posts" author="Dave Cross" type="list" %}
+</div>
